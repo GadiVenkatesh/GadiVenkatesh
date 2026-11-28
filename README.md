@@ -1,10 +1,87 @@
-# Hey, I'm Venkatesh! 👋
+<div align="center">
 
-Here are some ideas to get you started:
+# Hi, I'm Gadi Venkatesh 👋
 
-- 🔭 I’m currently working at Infor. You can check out the [Infor Depot Repair app](https://play.google.com/store/apps/details?id=com.infor.ln.depotrepair).
-- 🌱 I’m currently learning Low-Level Design (LLD) & High-Level Design (HLD).
-- 👯 I’m looking to collaborate on open-source projects.
-- 📫 Connect with me: [GitHub Profile](https://github.com/GadiVenkatesh)
-- 📫 Connect with me on LinkedIn: [LinkedIn](https://www.linkedin.com/in/gadi-venkatesh/)
-- 😄 Pronouns: He/Him 🙍🏻‍♂️
+### Software Engineer 2 | Java Backend Engineer | Cloud & Distributed Systems
+
+Building reliable backend services, cloud-native infrastructure, and secure enterprise integrations.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/gadi-venkatesh/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?logo=github)](https://github.com/GadiVenkatesh)
+
+</div>
+
+## 👨‍💻 About Me
+
+- Software Engineer 2 at **Redwood Software**, working on **JSCAPE Managed File Transfer (MFT) Server**.
+- Previously worked at **Infor**, developing enterprise backend applications.
+- Experienced in **Java, Spring Boot, Microservices, Multithreading, and distributed systems**.
+- Working across **SaaS infrastructure automation, AWS, Kubernetes, and Terraform**.
+- Hands-on with secure file-transfer technologies: **SFTP, FTPS, FTP, and AS2**.
+- Experience with authentication and enterprise SSO: **JWT, SAML, and OpenID Connect (OIDC)**.
+- Interested in **backend architecture, system design, cloud engineering, and open-source collaboration**.
+- Solved **550+ coding problems** across LeetCode and Scaler.
+
+## 🛠️ Technical Skills
+
+| Area | Technologies |
+|---|---|
+| Languages | Java, SQL, Python, C |
+| Backend | Spring Boot, Spring Security, Hibernate, Microservices, REST APIs |
+| Java / CS | OOP, Multithreading, Concurrency, Data Structures & Algorithms |
+| Cloud | AWS, EKS, ECR, S3, EFS, RDS, Route 53, Network Load Balancer |
+| Infrastructure & DevOps | Terraform, Docker, Kubernetes, Jenkins, CI/CD |
+| Security & Identity | JWT, SAML, OpenID Connect, SSO, TLS, FIPS |
+| File Transfer | SFTP, FTP, FTPS, AS2 |
+| Messaging & Data | Kafka, RabbitMQ, PostgreSQL, SQL Server, MongoDB |
+| Testing | JMeter, Integration Testing |
+| AI-assisted Development | Cursor, OpenAI Codex, OpenRouter |
+
+## 💼 Professional Focus
+
+### Redwood Software — Software Engineer 2
+Working on **JSCAPE MFT Server** and SaaS 2.0 engineering, with experience in:
+
+- Terraform-based single-click infrastructure automation.
+- AWS infrastructure integration and Kubernetes deployments.
+- Secure file-transfer protocols and TLS-related security validation.
+- JWT authentication and SAML / OpenID Connect SSO integrations.
+- Scheduled triggers, workflow execution, and Java concurrency.
+- JAR / JRE compatibility verification, integration testing, and JMeter performance testing.
+- Mentoring junior developers and collaborating on engineering improvements.
+
+### Infor — Software Engineer
+- Developed Java and Spring Boot microservices.
+- Built REST APIs and implemented JWT-based security.
+- Worked with Kafka, SQL databases, multithreading, and CI/CD.
+- Supported Docker, Kubernetes, and AWS deployments.
+
+## 🚀 Featured Areas
+
+- **Java & Backend Engineering** — Core Java, Spring Boot, Microservices, concurrency, and REST APIs.
+- **System Design** — Low-Level Design (LLD), High-Level Design (HLD), and distributed systems.
+- **Cloud & DevOps** — AWS, Terraform, Kubernetes, Docker, and CI/CD.
+- **Open Source** — Exploring projects and contributing to the developer ecosystem.
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=GadiVenkatesh&show_icons=true&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GadiVenkatesh&layout=compact&hide_border=true)
+
+</div>
+
+## 🤝 Connect With Me
+
+- LinkedIn: [gadi-venkatesh](https://www.linkedin.com/in/gadi-venkatesh/)
+- GitHub: [GadiVenkatesh](https://github.com/GadiVenkatesh)
+
+---
+
+<div align="center">
+
+*Always learning, building, and improving as an engineer.*
+
+</div>
