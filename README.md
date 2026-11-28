@@ -67,7 +67,7 @@ Working on **JSCAPE MFT Server** and SaaS 2.0 engineering, with experience in:
 
 I contribute to open-source projects by investigating issues, preparing fixes, adding tests, and documenting behavior.
 
-- [Spring Data Commons — Request-level sort field whitelist validation (PR)](https://github.com/GadiVenkatesh/spring-data-commons/pull/1)
+- [Spring Data Commons — Request-level sort field whitelist validation (fork PR)](https://github.com/GadiVenkatesh/spring-data-commons/pull/1)
 - [Spring Cloud Gateway — Late upstream response cleanup after circuit breaker timeout (draft PR)](https://github.com/GadiVenkatesh/spring-cloud-gateway/pull/1)
 - [Apache JMeter — Preserve property types during conversion (upstream PR)](https://github.com/apache/jmeter/pull/6832)
 - [AWS ECR Login — Configurable retries for transient Docker login failures (upstream PR)](https://github.com/aws-actions/amazon-ecr-login/pull/1382)
